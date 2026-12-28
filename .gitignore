@@ -1,0 +1,27 @@
+# 便携 PHP 运行时（体积大，本地开发用）
+php/
+
+# APK 解包资源（可从国服 APK 重新提取）
+apk_extract/
+
+# 运行时数据
+web/data/leaderboard.db
+
+# 测试
+test/node_modules/
+test/package-lock.json
+test/*.png
+test/*.bin
+
+# 测试用的原始二维码截图
+111.jpg
+222.jpg
+333.jpg
+code.jpg
+
+# 杂项
+*.zip
+.upload/
+
+# 根目录的旧映射（已并入 web/data/）
+/outfit_names_cn.json
